@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CounterApp</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="counter-app">
+        <h1>Counter App</h1>
+        <div id="value">0</div>
+        <button class="edit-btn" onclick="editcounter()">Edit</button><br><br>
+        <button class="control-btn" onclick="changevalue('+')">+</button>
+        <button class="control-btn" onclick="changevalue('-')">-</button><br><br>
+        <div>
+            <button class="multiple-btn" onclick="addstep(1)">1</button>
+            <button class="multiple-btn" onclick="addstep(2)">2</button>
+            <button class="multiple-btn" onclick="addstep(3)">3</button>
+            <button class="multiple-btn" onclick="addstep(4)">4</button>
+            <button class="multiple-btn" onclick="addstep(5)">5</button>
+        </div>
+        <p id="step-info">step:1</p>
+        <div>
+            <button class="reset-btn" onclick=" resetcounter()">Reset</button>
+            <button class="theme-btn" onclick="toggletheme()">Theme</button>
+        </div>
+        <div id="history"></div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <script src="./app.js">
+
+    </script>
+</body>
+
+</html>
